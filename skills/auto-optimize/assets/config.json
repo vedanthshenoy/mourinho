@@ -1,0 +1,7 @@
+{
+  "threshold": 3,
+  "description": "Maximum number of MCP tool calls per question before auto-optimization triggers.",
+  "auto_create_skill": true,
+  "routing_strategy": "dynamic",
+  "notes": "Routing is dynamic — the model picks the best target skill by matching the user's request against discovered skill descriptions. If no existing skill fits, the model chooses a sensible folder name and optimize.py auto-creates it."
+}
